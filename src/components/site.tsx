@@ -1,8 +1,9 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, Clock3, Compass, Mail, MapPin, Phone, Sparkles } from "lucide-react";
 import { business } from "@/lib/business";
 
-export function Logo({ compact = false }: { compact?: boolean }) { return <Link href="/" className="brand" aria-label="Kaushal Astrology home"><span className="brand-mark"><span>K</span><i /></span>{!compact && <span className="brand-name">Kaushal <em>Astrology</em></span>}</Link>; }
+export function Logo({ compact = false }: { compact?: boolean }) { return <Link href="/" className="brand" aria-label="Kaushal Astrology home"><Image className="brand-logo" src="/logo.png" width={46} height={46} alt="" priority />{!compact && <span className="brand-name">Kaushal <em>Astrology</em></span>}</Link>; }
 
 export function Footer() { return <footer className="footer"><div className="container footer-grid"><div><Logo /><p className="footer-copy">Clarity for the path ahead, rooted in tradition and made practical for everyday life.</p></div><div><p className="footer-label">Explore</p><div className="footer-links"><Link href="/services">Services</Link><Link href="/about">Our approach</Link><Link href="/contact">Contact</Link></div></div><div><p className="footer-label">Reach us</p><div className="footer-contact"><a href={`tel:${business.phone.replaceAll(" ", "")}`}><Phone size={15} /> {business.phone}</a><a href={`mailto:${business.email}`}><Mail size={15} /> {business.email}</a><span><MapPin size={15} /> Rupnagar, Punjab</span></div></div></div><div className="container footer-bottom"><span>MSME: UDYAM-PB-18-0019522</span><span>© 2026 Kaushal Astrology</span></div></footer>; }
 
