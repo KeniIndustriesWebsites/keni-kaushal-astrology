@@ -13,7 +13,7 @@ button { font: inherit; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 84px; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-family: 'Playfair Display', serif; color: var(--indigo); font-size: 18px; font-weight: 600; white-space: nowrap; }
 .brand-name em { color: var(--saffron); font-style: normal; }
-.brand-logo { display: block; width: 46px; height: 46px; object-fit: contain; }
+.brand-logo { display: block; width: 58px; height: 58px; object-fit: contain; }
 .brand-mark { display: grid; place-items: center; position: relative; width: 38px; height: 38px; border: 1.5px solid var(--saffron); border-radius: 50%; font-family: 'Playfair Display', serif; font-size: 23px; font-weight: 700; line-height: 1; }
 .brand-mark:before, .brand-mark:after { content: ''; position: absolute; width: 7px; height: 7px; border: 1px solid var(--saffron); transform: rotate(45deg); }
 .brand-mark:before { top: -4px; right: 5px; }.brand-mark:after { bottom: -4px; left: 5px; }.brand-mark i { position: absolute; width: 1px; height: 48px; background: var(--saffron); transform: rotate(35deg); opacity: .65; }
